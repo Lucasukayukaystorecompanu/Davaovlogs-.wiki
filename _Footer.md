@@ -1,0 +1,2 @@
+"Ever wondered what happens when a ship sinks? From the physics of buoyancy to the role of water pressure, let's dive deep beneath the waves to discover the fascinating science behind sinking ships. Stay tuned, you're about to get a real-life lesson on maritime disasters!"
+![Screenshot_2023-10-18-08-50-38-83_965bbf4d18d205f782c6b8409c5773a4](https://github.com/Lucasukayukaystorecompanu/Davaovlogs-/assets/148707606/599478cf-0335-4288-bafb-0811c6ddac9e)
